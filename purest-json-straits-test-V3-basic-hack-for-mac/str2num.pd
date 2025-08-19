@@ -1,0 +1,12 @@
+#N canvas 77 258 331 219 12;
+#X obj 51 24 inlet;
+#X obj 62 143 outlet;
+#X obj 105 80 symbol ";
+#X obj 61 105 s2l;
+#X obj 60 64 l2s;
+#X obj 146 24 loadbang;
+#X connect 0 0 4 0;
+#X connect 2 0 3 1;
+#X connect 3 0 1 0;
+#X connect 4 0 3 0;
+#X connect 5 0 2 0;
