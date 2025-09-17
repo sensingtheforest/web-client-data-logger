@@ -2,7 +2,7 @@
 
 This repository contains the code related to accessing a customised data logger developed as part of the [AHRC Sensing the Forest](https://sensingtheforest.github.io) project. You will find a web client in a Pd patch. Please note: this work is still under development.
 
-(c) 2024 by Anna Xambó, Michael Bell, Catrina Jones, Peter Batchelor, Luigi Marino, et al.
+(c) 2024 by Anna Xambó, Gerard Roma, Michael Bell, Catrina Jones, Peter Batchelor, Luigi Marino, et al.
 
 ## Introduction
 
